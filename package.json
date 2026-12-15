@@ -1,0 +1,15 @@
+{
+  "name": "restaurant-order-system",
+  "version": "1.0.0",
+  "description": "Restaurant Order System \u2014 Menu, tables and orders",
+  "author": "Aariz Rafi",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}
